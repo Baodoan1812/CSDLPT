@@ -1,0 +1,11 @@
+﻿instrument,family,so_file,nguong_do_dai_s,soft_low,soft_mid,soft_high,medium_low,medium_mid,medium_high,loud_low,loud_mid,loud_high,dac_biet,not_thap,not_cao,so_not_khac_nhau
+flute,woodwind,50,0.8,6,6,5,6,6,5,5,6,5,0,C4,E7,27
+oboe,woodwind,50,0.8,6,6,5,6,6,5,5,6,5,0,A#3,A#6,28
+clarinet,woodwind,50,0.8,7,8,8,0,0,0,10,10,7,0,D3,C7,27
+bassoon,woodwind,50,0.8,6,6,5,6,6,5,5,6,5,0,A#1,G5,30
+saxophone,woodwind,50,0.8,6,6,6,5,5,2,6,7,7,0,D3,F6,28
+cor-anglais,woodwind,50,0.8,6,6,5,6,6,5,5,6,5,0,E3,B5,22
+trumpet,brass,50,0.8,9,6,5,1,5,5,7,7,5,0,E2,E6,30
+trombone,brass,50,0.8,6,6,6,6,6,2,5,6,7,0,E2,E6,25
+french-horn,brass,50,0.8,6,6,5,6,6,5,5,6,5,0,A#1,E5,25
+tuba,brass,50,0.8,6,6,5,6,6,5,5,6,5,0,A#0,F4,26

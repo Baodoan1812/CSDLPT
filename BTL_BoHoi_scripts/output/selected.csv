@@ -1,0 +1,501 @@
+﻿instrument,pitch,midi,pitch_hz,duration_code,dynamics,articulation,raw_path,role,family,raw_sec,active_sec,status,dynamics_group,articulation_group,special_technique,register
+flute,C4,60,261.63,15,piano,normal,D:\csdldpt\Woodwind\flute\flute_C4_15_piano_normal.mp3,database,woodwind,1.463,1.451,ok,soft,normal,False,low
+flute,D4,62,293.66,1,pianissimo,normal,D:\csdldpt\Woodwind\flute\flute_D4_1_pianissimo_normal.mp3,database,woodwind,1.176,1.164,ok,soft,normal,False,low
+flute,F4,65,349.23,1,pianissimo,normal,D:\csdldpt\Woodwind\flute\flute_F4_1_pianissimo_normal.mp3,database,woodwind,1.071,1.059,ok,soft,normal,False,low
+flute,G#4,68,415.3,15,piano,normal,D:\csdldpt\Woodwind\flute\flute_Gs4_15_piano_normal.mp3,database,woodwind,1.306,1.295,ok,soft,normal,False,low
+flute,B4,71,493.88,15,piano,normal,D:\csdldpt\Woodwind\flute\flute_B4_15_piano_normal.mp3,database,woodwind,1.541,1.509,ok,soft,normal,False,low
+flute,C#5,73,554.37,15,pianissimo,normal,D:\csdldpt\Woodwind\flute\flute_Cs5_15_pianissimo_normal.mp3,database,woodwind,1.123,1.112,ok,soft,normal,False,low
+flute,D5,74,587.33,long,piano,normal,D:\csdldpt\Woodwind\flute\flute_D5_long_piano_normal.mp3,database,woodwind,3.892,3.881,ok,soft,normal,False,mid
+flute,E5,76,659.26,1,pianissimo,normal,D:\csdldpt\Woodwind\flute\flute_E5_1_pianissimo_normal.mp3,database,woodwind,1.254,1.242,ok,soft,normal,False,mid
+flute,G5,79,783.99,long,piano,normal,D:\csdldpt\Woodwind\flute\flute_G5_long_piano_normal.mp3,database,woodwind,4.441,4.429,ok,soft,normal,False,mid
+flute,A5,81,880.0,15,pianissimo,normal,D:\csdldpt\Woodwind\flute\flute_A5_15_pianissimo_normal.mp3,database,woodwind,1.332,1.321,ok,soft,normal,False,mid
+flute,C6,84,1046.5,long,piano,normal,D:\csdldpt\Woodwind\flute\flute_C6_long_piano_normal.mp3,database,woodwind,4.885,4.873,ok,soft,normal,False,mid
+flute,D6,86,1174.66,15,pianissimo,normal,D:\csdldpt\Woodwind\flute\flute_D6_15_pianissimo_normal.mp3,database,woodwind,1.62,1.602,ok,soft,normal,False,mid
+flute,D#6,87,1244.51,long,piano,normal,D:\csdldpt\Woodwind\flute\flute_Ds6_long_piano_normal.mp3,database,woodwind,3.135,3.111,ok,soft,normal,False,high
+flute,F#6,90,1479.98,long,piano,normal,D:\csdldpt\Woodwind\flute\flute_Fs6_long_piano_normal.mp3,database,woodwind,4.807,4.76,ok,soft,normal,False,high
+flute,A6,93,1760.0,long,piano,normal,D:\csdldpt\Woodwind\flute\flute_A6_long_piano_normal.mp3,database,woodwind,2.638,2.601,ok,soft,normal,False,high
+flute,C7,96,2093.0,15,piano,normal,D:\csdldpt\Woodwind\flute\flute_C7_15_piano_normal.mp3,database,woodwind,1.254,1.242,ok,soft,normal,False,high
+flute,E7,100,2637.02,15,piano,normal,D:\csdldpt\Woodwind\flute\flute_E7_15_piano_normal.mp3,database,woodwind,1.202,1.173,ok,soft,normal,False,high
+flute,C4,60,261.63,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_C4_15_mezzo-forte_normal.mp3,database,woodwind,1.28,1.268,ok,medium,normal,False,low
+flute,D4,62,293.66,15,mezzo-piano,normal,D:\csdldpt\Woodwind\flute\flute_D4_15_mezzo-piano_normal.mp3,database,woodwind,1.332,1.3,ok,medium,normal,False,low
+flute,F4,65,349.23,15,mezzo-piano,normal,D:\csdldpt\Woodwind\flute\flute_F4_15_mezzo-piano_normal.mp3,database,woodwind,1.332,1.321,ok,medium,normal,False,low
+flute,G#4,68,415.3,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_Gs4_15_mezzo-forte_normal.mp3,database,woodwind,1.489,1.474,ok,medium,normal,False,low
+flute,B4,71,493.88,15,mezzo-piano,normal,D:\csdldpt\Woodwind\flute\flute_B4_15_mezzo-piano_normal.mp3,database,woodwind,1.515,1.503,ok,medium,normal,False,low
+flute,C#5,73,554.37,15,mezzo-piano,normal,D:\csdldpt\Woodwind\flute\flute_Cs5_15_mezzo-piano_normal.mp3,database,woodwind,1.228,1.207,ok,medium,normal,False,low
+flute,D5,74,587.33,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_D5_15_mezzo-forte_normal.mp3,database,woodwind,1.437,1.405,ok,medium,normal,False,mid
+flute,E5,76,659.26,15,mezzo-piano,normal,D:\csdldpt\Woodwind\flute\flute_E5_15_mezzo-piano_normal.mp3,database,woodwind,1.254,1.242,ok,medium,normal,False,mid
+flute,G5,79,783.99,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_G5_15_mezzo-forte_normal.mp3,database,woodwind,1.489,1.474,ok,medium,normal,False,mid
+flute,A5,81,880.0,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_A5_15_mezzo-forte_normal.mp3,database,woodwind,1.463,1.44,ok,medium,normal,False,mid
+flute,B5,83,987.77,15,mezzo-piano,normal,D:\csdldpt\Woodwind\flute\flute_B5_15_mezzo-piano_normal.mp3,database,woodwind,1.332,1.321,ok,medium,normal,False,mid
+flute,D6,86,1174.66,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_D6_15_mezzo-forte_normal.mp3,database,woodwind,1.541,1.53,ok,medium,normal,False,mid
+flute,D#6,87,1244.51,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_Ds6_15_mezzo-forte_normal.mp3,database,woodwind,1.593,1.556,ok,medium,normal,False,high
+flute,F#6,90,1479.98,1,mezzo-piano,normal,D:\csdldpt\Woodwind\flute\flute_Fs6_1_mezzo-piano_normal.mp3,database,woodwind,1.672,1.614,ok,medium,normal,False,high
+flute,G#6,92,1661.22,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_Gs6_15_mezzo-forte_normal.mp3,database,woodwind,1.515,1.498,ok,medium,normal,False,high
+flute,B6,95,1975.53,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_B6_15_mezzo-forte_normal.mp3,database,woodwind,1.489,1.474,ok,medium,normal,False,high
+flute,D7,98,2349.32,15,mezzo-forte,normal,D:\csdldpt\Woodwind\flute\flute_D7_15_mezzo-forte_normal.mp3,database,woodwind,1.541,1.521,ok,medium,normal,False,high
+flute,C4,60,261.63,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_C4_15_forte_normal.mp3,database,woodwind,1.463,1.428,ok,loud,normal,False,low
+flute,D#4,63,311.13,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_Ds4_15_forte_normal.mp3,database,woodwind,1.437,1.425,ok,loud,normal,False,low
+flute,G4,67,392.0,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_G4_15_forte_normal.mp3,database,woodwind,1.463,1.44,ok,loud,normal,False,low
+flute,A#4,70,466.16,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_As4_15_forte_normal.mp3,database,woodwind,1.437,1.416,ok,loud,normal,False,low
+flute,C#5,73,554.37,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_Cs5_15_forte_normal.mp3,database,woodwind,1.411,1.393,ok,loud,normal,False,low
+flute,D5,74,587.33,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_D5_15_forte_normal.mp3,database,woodwind,1.411,1.37,ok,loud,normal,False,mid
+flute,E5,76,659.26,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_E5_15_forte_normal.mp3,database,woodwind,1.097,1.08,ok,loud,normal,False,mid
+flute,G5,79,783.99,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_G5_15_forte_normal.mp3,database,woodwind,1.332,1.312,ok,loud,normal,False,mid
+flute,A5,81,880.0,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_A5_15_forte_normal.mp3,database,woodwind,1.306,1.289,ok,loud,normal,False,mid
+flute,C6,84,1046.5,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_C6_15_forte_normal.mp3,database,woodwind,1.384,1.347,ok,loud,normal,False,mid
+flute,D6,86,1174.66,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_D6_15_forte_normal.mp3,database,woodwind,1.358,1.324,ok,loud,normal,False,mid
+flute,D#6,87,1244.51,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_Ds6_15_forte_normal.mp3,database,woodwind,1.306,1.265,ok,loud,normal,False,high
+flute,G6,91,1567.98,long,fortissimo,normal,D:\csdldpt\Woodwind\flute\flute_G6_long_fortissimo_normal.mp3,database,woodwind,3.056,2.961,ok,loud,normal,False,high
+flute,A#6,94,1864.66,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_As6_15_forte_normal.mp3,database,woodwind,1.541,1.521,ok,loud,normal,False,high
+flute,C#7,97,2217.46,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_Cs7_15_forte_normal.mp3,database,woodwind,1.28,1.196,ok,loud,normal,False,high
+flute,E7,100,2637.02,15,forte,normal,D:\csdldpt\Woodwind\flute\flute_E7_15_forte_normal.mp3,database,woodwind,1.019,0.964,ok,loud,normal,False,high
+oboe,A#3,58,233.08,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_As3_15_piano_normal.mp3,database,woodwind,1.541,1.53,ok,soft,normal,False,low
+oboe,C4,60,261.63,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_C4_15_piano_normal.mp3,database,woodwind,1.62,1.591,ok,soft,normal,False,low
+oboe,D#4,63,311.13,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_Ds4_15_piano_normal.mp3,database,woodwind,1.567,1.556,ok,soft,normal,False,low
+oboe,F4,65,349.23,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_F4_15_piano_normal.mp3,database,woodwind,1.358,1.347,ok,soft,normal,False,low
+oboe,G#4,68,415.3,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_Gs4_15_piano_normal.mp3,database,woodwind,1.019,0.987,ok,soft,normal,False,low
+oboe,A#4,70,466.16,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_As4_15_piano_normal.mp3,database,woodwind,1.384,1.358,ok,soft,normal,False,low
+oboe,E5,76,659.26,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_E5_15_piano_normal.mp3,database,woodwind,1.672,1.649,ok,soft,normal,False,mid
+oboe,F5,77,698.46,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_F5_15_piano_normal.mp3,database,woodwind,1.567,1.533,ok,soft,normal,False,mid
+oboe,F#5,78,739.99,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_Fs5_15_piano_normal.mp3,database,woodwind,1.855,1.823,ok,soft,normal,False,mid
+oboe,G#5,80,830.61,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_Gs5_15_piano_normal.mp3,database,woodwind,1.489,1.474,ok,soft,normal,False,mid
+oboe,A5,81,880.0,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_A5_15_piano_normal.mp3,database,woodwind,1.306,1.295,ok,soft,normal,False,mid
+oboe,A#5,82,932.33,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_As5_15_piano_normal.mp3,database,woodwind,1.358,1.347,ok,soft,normal,False,mid
+oboe,B5,83,987.77,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_B5_15_piano_normal.mp3,database,woodwind,1.541,1.509,ok,soft,normal,False,high
+oboe,D6,86,1174.66,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_D6_15_piano_normal.mp3,database,woodwind,1.489,1.463,ok,soft,normal,False,high
+oboe,F6,89,1396.91,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_F6_15_piano_normal.mp3,database,woodwind,1.489,1.477,ok,soft,normal,False,high
+oboe,G6,91,1567.98,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_G6_15_piano_normal.mp3,database,woodwind,1.672,1.66,ok,soft,normal,False,high
+oboe,A#6,94,1864.66,15,piano,normal,D:\csdldpt\Woodwind\oboe\oboe_As6_15_piano_normal.mp3,database,woodwind,1.045,1.033,ok,soft,normal,False,high
+oboe,A#3,58,233.08,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_As3_15_mezzo-forte_normal.mp3,database,woodwind,1.75,1.707,ok,medium,normal,False,low
+oboe,C4,60,261.63,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_C4_15_mezzo-forte_normal.mp3,database,woodwind,1.567,1.544,ok,medium,normal,False,low
+oboe,D#4,63,311.13,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Ds4_15_mezzo-forte_normal.mp3,database,woodwind,1.567,1.556,ok,medium,normal,False,low
+oboe,F4,65,349.23,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_F4_15_mezzo-forte_normal.mp3,database,woodwind,1.672,1.66,ok,medium,normal,False,low
+oboe,G#4,68,415.3,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Gs4_15_mezzo-forte_normal.mp3,database,woodwind,1.358,1.347,ok,medium,normal,False,low
+oboe,A#4,70,466.16,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_As4_15_mezzo-forte_normal.mp3,database,woodwind,1.332,1.312,ok,medium,normal,False,low
+oboe,B4,71,493.88,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_B4_15_mezzo-forte_normal.mp3,database,woodwind,1.567,1.556,ok,medium,normal,False,mid
+oboe,C#5,73,554.37,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Cs5_15_mezzo-forte_normal.mp3,database,woodwind,1.463,1.44,ok,medium,normal,False,mid
+oboe,D#5,75,622.25,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Ds5_15_mezzo-forte_normal.mp3,database,woodwind,1.567,1.544,ok,medium,normal,False,mid
+oboe,F#5,78,739.99,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Fs5_15_mezzo-forte_normal.mp3,database,woodwind,1.541,1.521,ok,medium,normal,False,mid
+oboe,G#5,80,830.61,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Gs5_15_mezzo-forte_normal.mp3,database,woodwind,1.567,1.544,ok,medium,normal,False,mid
+oboe,A#5,82,932.33,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_As5_15_mezzo-forte_normal.mp3,database,woodwind,1.515,1.498,ok,medium,normal,False,mid
+oboe,B5,83,987.77,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_B5_15_mezzo-forte_normal.mp3,database,woodwind,1.646,1.614,ok,medium,normal,False,high
+oboe,C#6,85,1108.73,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Cs6_15_mezzo-forte_normal.mp3,database,woodwind,1.776,1.741,ok,medium,normal,False,high
+oboe,E6,88,1318.51,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_E6_15_mezzo-forte_normal.mp3,database,woodwind,1.541,1.518,ok,medium,normal,False,high
+oboe,F#6,90,1479.98,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Fs6_15_mezzo-forte_normal.mp3,database,woodwind,1.515,1.498,ok,medium,normal,False,high
+oboe,G#6,92,1661.22,15,mezzo-forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Gs6_15_mezzo-forte_normal.mp3,database,woodwind,1.646,1.602,ok,medium,normal,False,high
+oboe,A#3,58,233.08,15,fortissimo,normal,D:\csdldpt\Woodwind\oboe\oboe_As3_15_fortissimo_normal.mp3,database,woodwind,1.933,1.881,ok,loud,normal,False,low
+oboe,C#4,61,277.18,15,fortissimo,normal,D:\csdldpt\Woodwind\oboe\oboe_Cs4_15_fortissimo_normal.mp3,database,woodwind,1.75,1.73,ok,loud,normal,False,low
+oboe,E4,64,329.63,15,forte,normal,D:\csdldpt\Woodwind\oboe\oboe_E4_15_forte_normal.mp3,database,woodwind,1.593,1.44,ok,loud,normal,False,low
+oboe,G4,67,392.0,15,forte,normal,D:\csdldpt\Woodwind\oboe\oboe_G4_15_forte_normal.mp3,database,woodwind,1.646,1.634,ok,loud,normal,False,low
+oboe,A#4,70,466.16,15,fortissimo,normal,D:\csdldpt\Woodwind\oboe\oboe_As4_15_fortissimo_normal.mp3,database,woodwind,1.855,1.823,ok,loud,normal,False,low
+oboe,B4,71,493.88,15,fortissimo,normal,D:\csdldpt\Woodwind\oboe\oboe_B4_15_fortissimo_normal.mp3,database,woodwind,1.933,1.892,ok,loud,normal,False,mid
+oboe,C#5,73,554.37,15,fortissimo,normal,D:\csdldpt\Woodwind\oboe\oboe_Cs5_15_fortissimo_normal.mp3,database,woodwind,1.672,1.637,ok,loud,normal,False,mid
+oboe,D#5,75,622.25,15,forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Ds5_15_forte_normal.mp3,database,woodwind,1.724,1.695,ok,loud,normal,False,mid
+oboe,F#5,78,739.99,15,fortissimo,normal,D:\csdldpt\Woodwind\oboe\oboe_Fs5_15_fortissimo_normal.mp3,database,woodwind,1.75,1.718,ok,loud,normal,False,mid
+oboe,G#5,80,830.61,15,forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Gs5_15_forte_normal.mp3,database,woodwind,1.776,1.73,ok,loud,normal,False,mid
+oboe,A#5,82,932.33,15,fortissimo,normal,D:\csdldpt\Woodwind\oboe\oboe_As5_15_fortissimo_normal.mp3,database,woodwind,1.593,1.556,ok,loud,normal,False,mid
+oboe,B5,83,987.77,15,fortissimo,normal,D:\csdldpt\Woodwind\oboe\oboe_B5_15_fortissimo_normal.mp3,database,woodwind,1.933,1.904,ok,loud,normal,False,high
+oboe,C#6,85,1108.73,15,forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Cs6_15_forte_normal.mp3,database,woodwind,1.907,1.884,ok,loud,normal,False,high
+oboe,D#6,87,1244.51,15,fortissimo,normal,D:\csdldpt\Woodwind\oboe\oboe_Ds6_15_fortissimo_normal.mp3,database,woodwind,1.776,1.765,ok,loud,normal,False,high
+oboe,F6,89,1396.91,15,forte,normal,D:\csdldpt\Woodwind\oboe\oboe_F6_15_forte_normal.mp3,database,woodwind,1.489,1.474,ok,loud,normal,False,high
+oboe,G#6,92,1661.22,15,forte,normal,D:\csdldpt\Woodwind\oboe\oboe_Gs6_15_forte_normal.mp3,database,woodwind,1.646,1.591,ok,loud,normal,False,high
+clarinet,D3,50,146.83,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_D3_15_piano_normal.mp3,database,woodwind,2.194,2.159,ok,soft,normal,False,low
+clarinet,F3,53,174.61,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_F3_15_pianissimo_normal.mp3,database,woodwind,2.273,2.252,ok,soft,normal,False,low
+clarinet,G#3,56,207.65,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Gs3_15_piano_normal.mp3,database,woodwind,2.22,2.183,ok,soft,normal,False,low
+clarinet,B3,59,246.94,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_B3_15_pianissimo_normal.mp3,database,woodwind,2.168,2.157,ok,soft,normal,False,low
+clarinet,D4,62,293.66,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_D4_15_pianissimo_normal.mp3,database,woodwind,2.011,1.985,ok,soft,normal,False,low
+clarinet,F4,65,349.23,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_F4_15_pianissimo_normal.mp3,database,woodwind,2.168,2.148,ok,soft,normal,False,low
+clarinet,F#4,66,369.99,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Fs4_15_pianissimo_normal.mp3,database,woodwind,2.22,2.194,ok,soft,normal,False,mid
+clarinet,A4,69,440.0,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_A4_15_piano_normal.mp3,database,woodwind,2.22,2.194,ok,soft,normal,False,mid
+clarinet,C5,72,523.25,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_C5_15_piano_normal.mp3,database,woodwind,2.247,2.229,ok,soft,normal,False,mid
+clarinet,D5,74,587.33,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_D5_15_pianissimo_normal.mp3,database,woodwind,2.377,2.366,ok,soft,normal,False,mid
+clarinet,F5,77,698.46,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_F5_15_piano_normal.mp3,database,woodwind,1.985,1.962,ok,soft,normal,False,mid
+clarinet,G#5,80,830.61,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Gs5_15_piano_normal.mp3,database,woodwind,1.985,1.95,ok,soft,normal,False,mid
+clarinet,A5,81,880.0,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_A5_15_piano_normal.mp3,database,woodwind,2.09,2.043,ok,soft,normal,False,high
+clarinet,C#6,85,1108.73,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Cs6_15_piano_normal.mp3,database,woodwind,2.09,2.043,ok,soft,normal,False,high
+clarinet,F6,89,1396.91,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_F6_15_piano_normal.mp3,database,woodwind,2.064,1.985,ok,soft,normal,False,high
+clarinet,G#6,92,1661.22,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Gs6_15_piano_normal.mp3,database,woodwind,1.907,1.846,ok,soft,normal,False,high
+clarinet,C7,96,2093.0,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_C7_15_pianissimo_normal.mp3,database,woodwind,2.064,2.032,ok,soft,normal,False,high
+clarinet,D3,50,146.83,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_D3_15_fortissimo_normal.mp3,database,woodwind,2.325,2.31,ok,loud,normal,False,low
+clarinet,F#3,54,185.0,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Fs3_15_forte_normal.mp3,database,woodwind,2.273,2.252,ok,loud,normal,False,low
+clarinet,A#3,58,233.08,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_As3_15_forte_normal.mp3,database,woodwind,2.325,2.31,ok,loud,normal,False,low
+clarinet,C#4,61,277.18,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Cs4_15_fortissimo_normal.mp3,database,woodwind,2.09,2.067,ok,loud,normal,False,low
+clarinet,F4,65,349.23,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_F4_15_fortissimo_normal.mp3,database,woodwind,2.168,2.125,ok,loud,normal,False,low
+clarinet,F#4,66,369.99,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Fs4_15_fortissimo_normal.mp3,database,woodwind,2.429,2.415,ok,loud,normal,False,mid
+clarinet,A4,69,440.0,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_A4_15_forte_normal.mp3,database,woodwind,2.299,2.264,ok,loud,normal,False,mid
+clarinet,C5,72,523.25,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_C5_15_forte_normal.mp3,database,woodwind,2.247,2.218,ok,loud,normal,False,mid
+clarinet,D5,74,587.33,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_D5_15_forte_normal.mp3,database,woodwind,2.064,2.02,ok,loud,normal,False,mid
+clarinet,F5,77,698.46,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_F5_15_forte_normal.mp3,database,woodwind,2.09,2.043,ok,loud,normal,False,mid
+clarinet,G#5,80,830.61,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Gs5_15_fortissimo_normal.mp3,database,woodwind,2.168,2.113,ok,loud,normal,False,mid
+clarinet,A5,81,880.0,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_A5_15_fortissimo_normal.mp3,database,woodwind,2.142,2.078,ok,loud,normal,False,high
+clarinet,C#6,85,1108.73,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Cs6_15_fortissimo_normal.mp3,database,woodwind,2.22,2.171,ok,loud,normal,False,high
+clarinet,F6,89,1396.91,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_F6_15_forte_normal.mp3,database,woodwind,2.116,2.055,ok,loud,normal,False,high
+clarinet,G#6,92,1661.22,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Gs6_15_forte_normal.mp3,database,woodwind,1.933,1.881,ok,loud,normal,False,high
+clarinet,C7,96,2093.0,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_C7_15_fortissimo_normal.mp3,database,woodwind,2.142,2.067,ok,loud,normal,False,high
+clarinet,D3,50,146.83,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_D3_15_pianissimo_normal.mp3,database,woodwind,2.142,2.125,ok,soft,normal,False,low
+clarinet,F3,53,174.61,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_F3_15_forte_normal.mp3,database,woodwind,2.351,2.31,ok,loud,normal,False,low
+clarinet,G#3,56,207.65,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Gs3_15_fortissimo_normal.mp3,database,woodwind,2.116,2.09,ok,loud,normal,False,low
+clarinet,B3,59,246.94,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_B3_15_forte_normal.mp3,database,woodwind,2.247,2.229,ok,loud,normal,False,low
+clarinet,D4,62,293.66,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_D4_15_fortissimo_normal.mp3,database,woodwind,2.142,2.101,ok,loud,normal,False,low
+clarinet,F4,65,349.23,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_F4_15_forte_normal.mp3,database,woodwind,2.168,2.148,ok,loud,normal,False,low
+clarinet,F#4,66,369.99,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Fs4_15_forte_normal.mp3,database,woodwind,2.194,2.183,ok,loud,normal,False,mid
+clarinet,G#4,68,415.3,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Gs4_15_fortissimo_normal.mp3,database,woodwind,1.985,1.95,ok,loud,normal,False,mid
+clarinet,B4,71,493.88,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_B4_15_piano_normal.mp3,database,woodwind,2.09,2.055,ok,soft,normal,False,mid
+clarinet,D#5,75,622.25,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Ds5_15_fortissimo_normal.mp3,database,woodwind,2.534,2.473,ok,loud,normal,False,mid
+clarinet,F#5,78,739.99,15,fortissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Fs5_15_fortissimo_normal.mp3,database,woodwind,2.377,2.322,ok,loud,normal,False,mid
+clarinet,G#5,80,830.61,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_Gs5_15_pianissimo_normal.mp3,database,woodwind,2.142,2.125,ok,soft,normal,False,mid
+clarinet,A5,81,880.0,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_A5_15_forte_normal.mp3,database,woodwind,2.064,2.032,ok,loud,normal,False,high
+clarinet,C6,84,1046.5,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_C6_15_pianissimo_normal.mp3,database,woodwind,1.802,1.776,ok,soft,normal,False,high
+clarinet,E6,88,1318.51,15,pianissimo,normal,D:\csdldpt\Woodwind\clarinet\clarinet_E6_15_pianissimo_normal.mp3,database,woodwind,1.75,1.683,ok,soft,normal,False,high
+clarinet,A6,93,1760.0,15,forte,normal,D:\csdldpt\Woodwind\clarinet\clarinet_A6_15_forte_normal.mp3,database,woodwind,2.168,2.101,ok,loud,normal,False,high
+clarinet,C7,96,2093.0,15,piano,normal,D:\csdldpt\Woodwind\clarinet\clarinet_C7_15_piano_normal.mp3,database,woodwind,2.299,2.252,ok,soft,normal,False,high
+bassoon,A#1,34,58.27,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_As1_15_piano_normal.mp3,database,woodwind,1.176,1.149,ok,soft,normal,False,low
+bassoon,C#2,37,69.3,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Cs2_15_piano_normal.mp3,database,woodwind,1.332,1.3,ok,soft,normal,False,low
+bassoon,E2,40,82.41,1,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_E2_1_piano_normal.mp3,database,woodwind,1.463,1.44,ok,soft,normal,False,low
+bassoon,G2,43,98.0,05,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_G2_05_piano_normal.mp3,database,woodwind,1.411,1.399,ok,soft,normal,False,low
+bassoon,A#2,46,116.54,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_As2_15_piano_normal.mp3,database,woodwind,1.411,1.393,ok,soft,normal,False,low
+bassoon,C#3,49,138.59,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Cs3_15_piano_normal.mp3,database,woodwind,1.332,1.3,ok,soft,normal,False,low
+bassoon,D3,50,146.83,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_D3_15_piano_normal.mp3,database,woodwind,1.437,1.405,ok,soft,normal,False,mid
+bassoon,F3,53,174.61,1,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_F3_1_piano_normal.mp3,database,woodwind,1.254,1.242,ok,soft,normal,False,mid
+bassoon,G#3,56,207.65,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Gs3_15_piano_normal.mp3,database,woodwind,1.254,1.219,ok,soft,normal,False,mid
+bassoon,A#3,58,233.08,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_As3_15_piano_normal.mp3,database,woodwind,1.358,1.324,ok,soft,normal,False,mid
+bassoon,C#4,61,277.18,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Cs4_15_piano_normal.mp3,database,woodwind,1.202,1.184,ok,soft,normal,False,mid
+bassoon,E4,64,329.63,1,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_E4_1_piano_normal.mp3,database,woodwind,1.28,1.265,ok,soft,normal,False,mid
+bassoon,F4,65,349.23,1,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_F4_1_piano_normal.mp3,database,woodwind,1.228,1.196,ok,soft,normal,False,high
+bassoon,G#4,68,415.3,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Gs4_15_piano_normal.mp3,database,woodwind,1.28,1.254,ok,soft,normal,False,high
+bassoon,B4,71,493.88,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_B4_15_piano_normal.mp3,database,woodwind,1.332,1.321,ok,soft,normal,False,high
+bassoon,C#5,73,554.37,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Cs5_15_piano_normal.mp3,database,woodwind,1.306,1.295,ok,soft,normal,False,high
+bassoon,E5,76,659.26,15,piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_E5_15_piano_normal.mp3,database,woodwind,1.672,1.637,ok,soft,normal,False,high
+bassoon,A#1,34,58.27,15,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_As1_15_mezzo-piano_normal.mp3,database,woodwind,1.358,1.324,ok,medium,normal,False,low
+bassoon,C#2,37,69.3,15,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Cs2_15_mezzo-piano_normal.mp3,database,woodwind,1.28,1.265,ok,medium,normal,False,low
+bassoon,F2,41,87.31,1,mezzo-forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_F2_1_mezzo-forte_normal.mp3,database,woodwind,1.358,1.3,ok,medium,normal,False,low
+bassoon,G#2,44,103.83,1,mezzo-forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Gs2_1_mezzo-forte_normal.mp3,database,woodwind,1.306,1.289,ok,medium,normal,False,low
+bassoon,A#2,46,116.54,1,mezzo-forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_As2_1_mezzo-forte_normal.mp3,database,woodwind,1.332,1.312,ok,medium,normal,False,low
+bassoon,C#3,49,138.59,05,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Cs3_05_mezzo-piano_normal.mp3,database,woodwind,1.411,1.382,ok,medium,normal,False,low
+bassoon,D3,50,146.83,15,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_D3_15_mezzo-piano_normal.mp3,database,woodwind,1.28,1.254,ok,medium,normal,False,mid
+bassoon,G3,55,196.0,1,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_G3_1_mezzo-piano_normal.mp3,database,woodwind,1.437,1.405,ok,medium,normal,False,mid
+bassoon,A3,57,220.0,1,mezzo-forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_A3_1_mezzo-forte_normal.mp3,database,woodwind,1.332,1.3,ok,medium,normal,False,mid
+bassoon,C4,60,261.63,1,mezzo-forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_C4_1_mezzo-forte_normal.mp3,database,woodwind,1.384,1.358,ok,medium,normal,False,mid
+bassoon,D4,62,293.66,1,mezzo-forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_D4_1_mezzo-forte_normal.mp3,database,woodwind,1.384,1.358,ok,medium,normal,False,mid
+bassoon,E4,64,329.63,1,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_E4_1_mezzo-piano_normal.mp3,database,woodwind,1.358,1.335,ok,medium,normal,False,mid
+bassoon,F4,65,349.23,1,mezzo-forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_F4_1_mezzo-forte_normal.mp3,database,woodwind,1.384,1.37,ok,medium,normal,False,high
+bassoon,G4,67,392.0,1,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_G4_1_mezzo-piano_normal.mp3,database,woodwind,1.384,1.358,ok,medium,normal,False,high
+bassoon,A#4,70,466.16,1,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_As4_1_mezzo-piano_normal.mp3,database,woodwind,1.384,1.358,ok,medium,normal,False,high
+bassoon,D5,74,587.33,15,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_D5_15_mezzo-piano_normal.mp3,database,woodwind,1.332,1.321,ok,medium,normal,False,high
+bassoon,G5,79,783.99,1,mezzo-piano,normal,D:\csdldpt\Woodwind\bassoon\bassoon_G5_1_mezzo-piano_normal.mp3,database,woodwind,1.358,1.324,ok,medium,normal,False,high
+bassoon,A#1,34,58.27,1,fortissimo,normal,D:\csdldpt\Woodwind\bassoon\bassoon_As1_1_fortissimo_normal.mp3,database,woodwind,1.489,1.463,ok,loud,normal,False,low
+bassoon,D2,38,73.42,1,fortissimo,normal,D:\csdldpt\Woodwind\bassoon\bassoon_D2_1_fortissimo_normal.mp3,database,woodwind,1.437,1.393,ok,loud,normal,False,low
+bassoon,F#2,42,92.5,05,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Fs2_05_forte_normal.mp3,database,woodwind,1.463,1.44,ok,loud,normal,False,low
+bassoon,A2,45,110.0,1,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_A2_1_forte_normal.mp3,database,woodwind,1.358,1.335,ok,loud,normal,False,low
+bassoon,C#3,49,138.59,1,fortissimo,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Cs3_1_fortissimo_normal.mp3,database,woodwind,1.306,1.277,ok,loud,normal,False,low
+bassoon,D3,50,146.83,15,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_D3_15_forte_normal.mp3,database,woodwind,1.411,1.382,ok,loud,normal,False,mid
+bassoon,F3,53,174.61,1,fortissimo,normal,D:\csdldpt\Woodwind\bassoon\bassoon_F3_1_fortissimo_normal.mp3,database,woodwind,1.384,1.347,ok,loud,normal,False,mid
+bassoon,G#3,56,207.65,05,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Gs3_05_forte_normal.mp3,database,woodwind,1.384,1.347,ok,loud,normal,False,mid
+bassoon,A#3,58,233.08,15,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_As3_15_forte_normal.mp3,database,woodwind,1.332,1.312,ok,loud,normal,False,mid
+bassoon,C#4,61,277.18,1,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Cs4_1_forte_normal.mp3,database,woodwind,1.437,1.416,ok,loud,normal,False,mid
+bassoon,E4,64,329.63,05,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_E4_05_forte_normal.mp3,database,woodwind,1.463,1.428,ok,loud,normal,False,mid
+bassoon,F4,65,349.23,05,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_F4_05_forte_normal.mp3,database,woodwind,1.489,1.451,ok,loud,normal,False,high
+bassoon,G#4,68,415.3,05,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Gs4_05_forte_normal.mp3,database,woodwind,1.463,1.44,ok,loud,normal,False,high
+bassoon,B4,71,493.88,1,fortissimo,normal,D:\csdldpt\Woodwind\bassoon\bassoon_B4_1_fortissimo_normal.mp3,database,woodwind,1.384,1.347,ok,loud,normal,False,high
+bassoon,C#5,73,554.37,1,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_Cs5_1_forte_normal.mp3,database,woodwind,1.28,1.265,ok,loud,normal,False,high
+bassoon,E5,76,659.26,15,forte,normal,D:\csdldpt\Woodwind\bassoon\bassoon_E5_15_forte_normal.mp3,database,woodwind,1.384,1.347,ok,loud,normal,False,high
+saxophone,D#3,51,155.56,15,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Ds3_15_piano_normal.mp3,database,woodwind,1.515,1.474,ok,soft,normal,False,low
+saxophone,F#3,54,185.0,1,pianissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Fs3_1_pianissimo_normal.mp3,database,woodwind,1.332,1.3,ok,soft,normal,False,low
+saxophone,G#3,56,207.65,15,pianissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Gs3_15_pianissimo_normal.mp3,database,woodwind,1.332,1.277,ok,soft,normal,False,low
+saxophone,A#3,58,233.08,1,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_As3_1_piano_normal.mp3,database,woodwind,1.176,1.126,ok,soft,normal,False,low
+saxophone,C#4,61,277.18,15,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Cs4_15_piano_normal.mp3,database,woodwind,1.228,1.184,ok,soft,normal,False,low
+saxophone,D#4,63,311.13,05,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Ds4_05_piano_normal.mp3,database,woodwind,0.862,0.824,ok,soft,normal,False,low
+saxophone,E4,64,329.63,15,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_E4_15_piano_normal.mp3,database,woodwind,1.254,1.207,ok,soft,normal,False,mid
+saxophone,F#4,66,369.99,15,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Fs4_15_piano_normal.mp3,database,woodwind,1.176,1.126,ok,soft,normal,False,mid
+saxophone,A4,69,440.0,1,pianissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_A4_1_pianissimo_normal.mp3,database,woodwind,1.332,1.265,ok,soft,normal,False,mid
+saxophone,B4,71,493.88,15,pianissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_B4_15_pianissimo_normal.mp3,database,woodwind,1.437,1.37,ok,soft,normal,False,mid
+saxophone,C#5,73,554.37,15,pianissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Cs5_15_pianissimo_normal.mp3,database,woodwind,1.515,1.451,ok,soft,normal,False,mid
+saxophone,E5,76,659.26,1,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_E5_1_piano_normal.mp3,database,woodwind,1.358,1.324,ok,soft,normal,False,mid
+saxophone,F5,77,698.46,15,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_F5_15_piano_normal.mp3,database,woodwind,1.202,1.138,ok,soft,normal,False,high
+saxophone,G#5,80,830.61,15,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Gs5_15_piano_normal.mp3,database,woodwind,0.993,0.952,ok,soft,normal,False,high
+saxophone,B5,83,987.77,1,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_B5_1_piano_normal.mp3,database,woodwind,1.28,1.242,ok,soft,normal,False,high
+saxophone,D#6,87,1244.51,1,pianissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Ds6_1_pianissimo_normal.mp3,database,woodwind,1.332,1.277,ok,soft,normal,False,high
+saxophone,F6,89,1396.91,15,piano,normal,D:\csdldpt\Woodwind\saxophone\saxophone_F6_15_piano_normal.mp3,database,woodwind,1.437,1.405,ok,soft,normal,False,high
+saxophone,D#3,51,155.56,1,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Ds3_1_mezzo-forte_normal.mp3,database,woodwind,0.967,0.929,ok,medium,normal,False,low
+saxophone,E3,52,164.81,05,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_E3_05_mezzo-forte_normal.mp3,database,woodwind,0.94,0.894,ok,medium,normal,False,low
+saxophone,F3,53,174.61,15,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_F3_15_mezzo-forte_normal.mp3,database,woodwind,1.228,1.196,ok,medium,normal,False,low
+saxophone,F#3,54,185.0,05,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Fs3_05_mezzo-forte_normal.mp3,database,woodwind,0.888,0.848,ok,medium,normal,False,low
+saxophone,C4,60,261.63,1,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_C4_1_mezzo-forte_normal.mp3,database,woodwind,1.176,1.138,ok,medium,normal,False,low
+saxophone,E4,64,329.63,1,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_E4_1_mezzo-forte_normal.mp3,database,woodwind,1.254,1.184,ok,medium,normal,False,mid
+saxophone,F#4,66,369.99,15,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Fs4_15_mezzo-forte_normal.mp3,database,woodwind,0.914,0.882,ok,medium,normal,False,mid
+saxophone,C5,72,523.25,1,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_C5_1_mezzo-forte_normal.mp3,database,woodwind,0.94,0.894,ok,medium,normal,False,mid
+saxophone,D#5,75,622.25,1,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Ds5_1_mezzo-forte_normal.mp3,database,woodwind,0.888,0.836,ok,medium,normal,False,mid
+saxophone,E5,76,659.26,1,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_E5_1_mezzo-forte_normal.mp3,database,woodwind,0.914,0.894,ok,medium,normal,False,mid
+saxophone,G5,79,783.99,15,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_G5_15_mezzo-forte_normal.mp3,database,woodwind,1.28,1.207,ok,medium,normal,False,high
+saxophone,E6,88,1318.51,1,mezzo-forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_E6_1_mezzo-forte_normal.mp3,database,woodwind,0.993,0.917,ok,medium,normal,False,high
+saxophone,D3,50,146.83,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_D3_15_fortissimo_normal.mp3,database,woodwind,1.228,1.184,ok,loud,normal,False,low
+saxophone,F3,53,174.61,1,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_F3_1_forte_normal.mp3,database,woodwind,1.254,1.219,ok,loud,normal,False,low
+saxophone,A3,57,220.0,15,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_A3_15_forte_normal.mp3,database,woodwind,1.28,1.231,ok,loud,normal,False,low
+saxophone,C4,60,261.63,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_C4_15_fortissimo_normal.mp3,database,woodwind,1.228,1.173,ok,loud,normal,False,low
+saxophone,D#4,63,311.13,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Ds4_15_fortissimo_normal.mp3,database,woodwind,1.071,1.01,ok,loud,normal,False,low
+saxophone,E4,64,329.63,1,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_E4_1_forte_normal.mp3,database,woodwind,1.384,1.335,ok,loud,normal,False,mid
+saxophone,F#4,66,369.99,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Fs4_15_fortissimo_normal.mp3,database,woodwind,1.202,1.149,ok,loud,normal,False,mid
+saxophone,A4,69,440.0,15,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_A4_15_forte_normal.mp3,database,woodwind,1.071,1.01,ok,loud,normal,False,mid
+saxophone,B4,71,493.88,15,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_B4_15_forte_normal.mp3,database,woodwind,1.254,1.173,ok,loud,normal,False,mid
+saxophone,D5,74,587.33,1,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_D5_1_forte_normal.mp3,database,woodwind,1.358,1.3,ok,loud,normal,False,mid
+saxophone,E5,76,659.26,15,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_E5_15_forte_normal.mp3,database,woodwind,1.202,1.126,ok,loud,normal,False,mid
+saxophone,F5,77,698.46,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_F5_15_fortissimo_normal.mp3,database,woodwind,1.254,1.184,ok,loud,normal,False,high
+saxophone,G#5,80,830.61,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Gs5_15_fortissimo_normal.mp3,database,woodwind,1.228,1.161,ok,loud,normal,False,high
+saxophone,B5,83,987.77,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_B5_15_fortissimo_normal.mp3,database,woodwind,1.019,0.952,ok,loud,normal,False,high
+saxophone,D6,86,1174.66,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_D6_15_fortissimo_normal.mp3,database,woodwind,1.149,1.068,ok,loud,normal,False,high
+saxophone,F6,89,1396.91,15,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_F6_15_forte_normal.mp3,database,woodwind,1.306,1.242,ok,loud,normal,False,high
+saxophone,D#3,51,155.56,very-long,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_Ds3_very-long_forte_normal.mp3,database,woodwind,4.206,4.156,ok,loud,normal,False,low
+saxophone,E4,64,329.63,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_E4_15_fortissimo_normal.mp3,database,woodwind,1.149,1.068,ok,loud,normal,False,mid
+saxophone,F5,77,698.46,15,forte,normal,D:\csdldpt\Woodwind\saxophone\saxophone_F5_15_forte_normal.mp3,database,woodwind,1.228,1.149,ok,loud,normal,False,high
+saxophone,B5,83,987.77,1,pianissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_B5_1_pianissimo_normal.mp3,database,woodwind,1.202,1.138,ok,soft,normal,False,high
+saxophone,F6,89,1396.91,15,fortissimo,normal,D:\csdldpt\Woodwind\saxophone\saxophone_F6_15_fortissimo_normal.mp3,database,woodwind,1.384,1.3,ok,loud,normal,False,high
+cor-anglais,E3,52,164.81,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_E3_15_pianissimo_normal.mp3,database,woodwind,2.456,2.426,ok,soft,normal,False,low
+cor-anglais,F3,53,174.61,15,piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_F3_15_piano_normal.mp3,database,woodwind,1.959,1.927,ok,soft,normal,False,low
+cor-anglais,G3,55,196.0,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_G3_15_pianissimo_normal.mp3,database,woodwind,2.273,2.241,ok,soft,normal,False,low
+cor-anglais,A3,57,220.0,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_A3_15_pianissimo_normal.mp3,database,woodwind,2.325,2.313,ok,soft,normal,False,low
+cor-anglais,B3,59,246.94,1,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_B3_1_pianissimo_normal.mp3,database,woodwind,2.064,2.052,ok,soft,normal,False,low
+cor-anglais,D4,62,293.66,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_D4_15_pianissimo_normal.mp3,database,woodwind,2.247,2.235,ok,soft,normal,False,low
+cor-anglais,D#4,63,311.13,1,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Ds4_1_pianissimo_normal.mp3,database,woodwind,1.881,1.858,ok,soft,normal,False,mid
+cor-anglais,F4,65,349.23,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_F4_15_pianissimo_normal.mp3,database,woodwind,2.194,2.183,ok,soft,normal,False,mid
+cor-anglais,G4,67,392.0,1,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_G4_1_pianissimo_normal.mp3,database,woodwind,1.358,1.335,ok,soft,normal,False,mid
+cor-anglais,G#4,68,415.3,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Gs4_15_pianissimo_normal.mp3,database,woodwind,2.299,2.276,ok,soft,normal,False,mid
+cor-anglais,A#4,70,466.16,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_As4_15_pianissimo_normal.mp3,database,woodwind,2.142,2.113,ok,soft,normal,False,mid
+cor-anglais,C5,72,523.25,1,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_C5_1_pianissimo_normal.mp3,database,woodwind,1.515,1.498,ok,soft,normal,False,mid
+cor-anglais,C#5,73,554.37,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Cs5_15_pianissimo_normal.mp3,database,woodwind,2.116,2.101,ok,soft,normal,False,high
+cor-anglais,D#5,75,622.25,1,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Ds5_1_pianissimo_normal.mp3,database,woodwind,1.515,1.486,ok,soft,normal,False,high
+cor-anglais,F#5,78,739.99,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Fs5_15_pianissimo_normal.mp3,database,woodwind,2.038,2.02,ok,soft,normal,False,high
+cor-anglais,G#5,80,830.61,15,pianissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Gs5_15_pianissimo_normal.mp3,database,woodwind,2.325,2.299,ok,soft,normal,False,high
+cor-anglais,B5,83,987.77,15,piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_B5_15_piano_normal.mp3,database,woodwind,2.09,2.055,ok,soft,normal,False,high
+cor-anglais,E3,52,164.81,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_E3_15_mezzo-piano_normal.mp3,database,woodwind,1.75,1.739,ok,medium,normal,False,low
+cor-anglais,F#3,54,185.0,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Fs3_15_mezzo-piano_normal.mp3,database,woodwind,1.75,1.73,ok,medium,normal,False,low
+cor-anglais,G#3,56,207.65,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Gs3_15_mezzo-piano_normal.mp3,database,woodwind,1.985,1.974,ok,medium,normal,False,low
+cor-anglais,A#3,58,233.08,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_As3_15_mezzo-piano_normal.mp3,database,woodwind,1.776,1.741,ok,medium,normal,False,low
+cor-anglais,C4,60,261.63,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_C4_15_mezzo-piano_normal.mp3,database,woodwind,1.698,1.686,ok,medium,normal,False,low
+cor-anglais,D4,62,293.66,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_D4_15_mezzo-piano_normal.mp3,database,woodwind,1.881,1.858,ok,medium,normal,False,low
+cor-anglais,D#4,63,311.13,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Ds4_15_mezzo-piano_normal.mp3,database,woodwind,2.011,1.985,ok,medium,normal,False,mid
+cor-anglais,F4,65,349.23,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_F4_15_mezzo-piano_normal.mp3,database,woodwind,1.959,1.948,ok,medium,normal,False,mid
+cor-anglais,G4,67,392.0,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_G4_15_mezzo-piano_normal.mp3,database,woodwind,1.959,1.916,ok,medium,normal,False,mid
+cor-anglais,G#4,68,415.3,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Gs4_15_mezzo-piano_normal.mp3,database,woodwind,1.776,1.753,ok,medium,normal,False,mid
+cor-anglais,A#4,70,466.16,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_As4_15_mezzo-piano_normal.mp3,database,woodwind,1.724,1.695,ok,medium,normal,False,mid
+cor-anglais,C5,72,523.25,15,mezzo-forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_C5_15_mezzo-forte_normal.mp3,database,woodwind,1.698,1.683,ok,medium,normal,False,mid
+cor-anglais,C#5,73,554.37,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Cs5_15_mezzo-piano_normal.mp3,database,woodwind,1.855,1.843,ok,medium,normal,False,high
+cor-anglais,D#5,75,622.25,15,mezzo-forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Ds5_15_mezzo-forte_normal.mp3,database,woodwind,1.567,1.544,ok,medium,normal,False,high
+cor-anglais,F#5,78,739.99,15,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Fs5_15_mezzo-piano_normal.mp3,database,woodwind,2.011,1.985,ok,medium,normal,False,high
+cor-anglais,G#5,80,830.61,15,mezzo-forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Gs5_15_mezzo-forte_normal.mp3,database,woodwind,1.62,1.591,ok,medium,normal,False,high
+cor-anglais,B5,83,987.77,1,mezzo-piano,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_B5_1_mezzo-piano_normal.mp3,database,woodwind,0.94,0.917,ok,medium,normal,False,high
+cor-anglais,E3,52,164.81,15,fortissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_E3_15_fortissimo_normal.mp3,database,woodwind,1.829,1.811,ok,loud,normal,False,low
+cor-anglais,F#3,54,185.0,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Fs3_15_forte_normal.mp3,database,woodwind,1.567,1.533,ok,loud,normal,False,low
+cor-anglais,A3,57,220.0,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_A3_15_forte_normal.mp3,database,woodwind,1.776,1.73,ok,loud,normal,False,low
+cor-anglais,C4,60,261.63,15,fortissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_C4_15_fortissimo_normal.mp3,database,woodwind,1.802,1.776,ok,loud,normal,False,low
+cor-anglais,D4,62,293.66,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_D4_15_forte_normal.mp3,database,woodwind,1.646,1.614,ok,loud,normal,False,low
+cor-anglais,D#4,63,311.13,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Ds4_15_forte_normal.mp3,database,woodwind,1.855,1.834,ok,loud,normal,False,mid
+cor-anglais,F4,65,349.23,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_F4_15_forte_normal.mp3,database,woodwind,1.567,1.544,ok,loud,normal,False,mid
+cor-anglais,G4,67,392.0,15,fortissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_G4_15_fortissimo_normal.mp3,database,woodwind,1.802,1.765,ok,loud,normal,False,mid
+cor-anglais,G#4,68,415.3,1,fortissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Gs4_1_fortissimo_normal.mp3,database,woodwind,1.045,1.01,ok,loud,normal,False,mid
+cor-anglais,A#4,70,466.16,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_As4_15_forte_normal.mp3,database,woodwind,1.437,1.416,ok,loud,normal,False,mid
+cor-anglais,C5,72,523.25,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_C5_15_forte_normal.mp3,database,woodwind,1.489,1.463,ok,loud,normal,False,mid
+cor-anglais,C#5,73,554.37,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Cs5_15_forte_normal.mp3,database,woodwind,1.776,1.741,ok,loud,normal,False,high
+cor-anglais,D#5,75,622.25,15,fortissimo,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Ds5_15_fortissimo_normal.mp3,database,woodwind,1.75,1.739,ok,loud,normal,False,high
+cor-anglais,F#5,78,739.99,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_Fs5_15_forte_normal.mp3,database,woodwind,1.646,1.602,ok,loud,normal,False,high
+cor-anglais,A5,81,880.0,15,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_A5_15_forte_normal.mp3,database,woodwind,1.489,1.451,ok,loud,normal,False,high
+cor-anglais,B5,83,987.77,1,forte,normal,D:\csdldpt\Woodwind\cor anglais\cor-anglais_B5_1_forte_normal.mp3,database,woodwind,1.071,1.045,ok,loud,normal,False,high
+trumpet,E2,40,82.41,long,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_E2_long_pianissimo_normal.mp3,database,brass,3.082,3.019,ok,soft,normal,False,low
+trumpet,F#2,42,92.5,long,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_Fs2_long_pianissimo_normal.mp3,database,brass,3.239,3.216,ok,soft,normal,False,low
+trumpet,A2,45,110.0,long,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_A2_long_pianissimo_normal.mp3,database,brass,2.482,2.415,ok,soft,normal,False,low
+trumpet,C#3,49,138.59,long,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_Cs3_long_pianissimo_normal.mp3,database,brass,2.456,2.444,ok,soft,normal,False,low
+trumpet,G3,55,196.0,15,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_G3_15_pianissimo_normal.mp3,database,brass,2.273,2.261,ok,soft,normal,False,low
+trumpet,G#3,56,207.65,15,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_Gs3_15_pianissimo_normal.mp3,database,brass,2.273,2.241,ok,soft,normal,False,low
+trumpet,A3,57,220.0,15,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_A3_15_pianissimo_normal.mp3,database,brass,2.273,2.241,ok,soft,normal,False,mid
+trumpet,C4,60,261.63,15,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_C4_15_pianissimo_normal.mp3,database,brass,2.351,2.31,ok,soft,normal,False,mid
+trumpet,D#4,63,311.13,15,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_Ds4_15_pianissimo_normal.mp3,database,brass,2.56,2.543,ok,soft,normal,False,mid
+trumpet,F#4,66,369.99,long,piano,normal,D:\csdldpt\Brass\trumpet\trumpet_Fs4_long_piano_normal.mp3,database,brass,1.541,1.509,ok,soft,normal,False,mid
+trumpet,A4,69,440.0,long,piano,normal,D:\csdldpt\Brass\trumpet\trumpet_A4_long_piano_normal.mp3,database,brass,1.541,1.521,ok,soft,normal,False,mid
+trumpet,C5,72,523.25,long,piano,normal,D:\csdldpt\Brass\trumpet\trumpet_C5_long_piano_normal.mp3,database,brass,1.62,1.579,ok,soft,normal,False,mid
+trumpet,C#5,73,554.37,15,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_Cs5_15_pianissimo_normal.mp3,database,brass,2.456,2.392,ok,soft,normal,False,high
+trumpet,D#5,75,622.25,long,piano,normal,D:\csdldpt\Brass\trumpet\trumpet_Ds5_long_piano_normal.mp3,database,brass,1.437,1.382,ok,soft,normal,False,high
+trumpet,G5,79,783.99,long,piano,normal,D:\csdldpt\Brass\trumpet\trumpet_G5_long_piano_normal.mp3,database,brass,1.489,1.463,ok,soft,normal,False,high
+trumpet,A#5,82,932.33,long,piano,normal,D:\csdldpt\Brass\trumpet\trumpet_As5_long_piano_normal.mp3,database,brass,1.489,1.474,ok,soft,normal,False,high
+trumpet,D6,86,1174.66,long,piano,normal,D:\csdldpt\Brass\trumpet\trumpet_D6_long_piano_normal.mp3,database,brass,1.776,1.741,ok,soft,normal,False,high
+trumpet,G3,55,196.0,long,mezzo-forte,normal,D:\csdldpt\Brass\trumpet\trumpet_G3_long_mezzo-forte_normal.mp3,database,brass,1.646,1.625,ok,medium,normal,False,low
+trumpet,A#3,58,233.08,long,mezzo-piano,normal,D:\csdldpt\Brass\trumpet\trumpet_As3_long_mezzo-piano_normal.mp3,database,brass,1.541,1.521,ok,medium,normal,False,mid
+trumpet,D4,62,293.66,long,mezzo-piano,normal,D:\csdldpt\Brass\trumpet\trumpet_D4_long_mezzo-piano_normal.mp3,database,brass,1.489,1.474,ok,medium,normal,False,mid
+trumpet,F4,65,349.23,long,mezzo-piano,normal,D:\csdldpt\Brass\trumpet\trumpet_F4_long_mezzo-piano_normal.mp3,database,brass,1.202,1.173,ok,medium,normal,False,mid
+trumpet,A4,69,440.0,long,mezzo-piano,normal,D:\csdldpt\Brass\trumpet\trumpet_A4_long_mezzo-piano_normal.mp3,database,brass,1.489,1.451,ok,medium,normal,False,mid
+trumpet,C5,72,523.25,long,mezzo-piano,normal,D:\csdldpt\Brass\trumpet\trumpet_C5_long_mezzo-piano_normal.mp3,database,brass,1.071,1.022,ok,medium,normal,False,mid
+trumpet,D#5,75,622.25,long,mezzo-forte,normal,D:\csdldpt\Brass\trumpet\trumpet_Ds5_long_mezzo-forte_normal.mp3,database,brass,1.358,1.335,ok,medium,normal,False,high
+trumpet,G5,79,783.99,long,mezzo-piano,normal,D:\csdldpt\Brass\trumpet\trumpet_G5_long_mezzo-piano_normal.mp3,database,brass,1.358,1.277,ok,medium,normal,False,high
+trumpet,A#5,82,932.33,long,mezzo-piano,normal,D:\csdldpt\Brass\trumpet\trumpet_As5_long_mezzo-piano_normal.mp3,database,brass,1.437,1.393,ok,medium,normal,False,high
+trumpet,C#6,85,1108.73,15,mezzo-forte,normal,D:\csdldpt\Brass\trumpet\trumpet_Cs6_15_mezzo-forte_normal.mp3,database,brass,2.638,2.496,ok,medium,normal,False,high
+trumpet,D6,86,1174.66,long,mezzo-piano,normal,D:\csdldpt\Brass\trumpet\trumpet_D6_long_mezzo-piano_normal.mp3,database,brass,1.698,1.649,ok,medium,normal,False,high
+trumpet,D#3,51,155.56,long,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_Ds3_long_forte_normal.mp3,database,brass,1.567,1.544,ok,loud,normal,False,low
+trumpet,E3,52,164.81,15,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_E3_15_forte_normal.mp3,database,brass,2.299,2.206,ok,loud,normal,False,low
+trumpet,F3,53,174.61,15,fortissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_F3_15_fortissimo_normal.mp3,database,brass,2.612,2.252,ok,loud,normal,False,low
+trumpet,G3,55,196.0,15,fortissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_G3_15_fortissimo_normal.mp3,database,brass,2.508,2.101,ok,loud,normal,False,low
+trumpet,G#3,56,207.65,15,fortissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_Gs3_15_fortissimo_normal.mp3,database,brass,2.612,2.194,ok,loud,normal,False,low
+trumpet,A3,57,220.0,1,fortissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_A3_1_fortissimo_normal.mp3,database,brass,2.664,2.241,ok,loud,normal,False,mid
+trumpet,C4,60,261.63,1,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_C4_1_forte_normal.mp3,database,brass,2.403,2.148,ok,loud,normal,False,mid
+trumpet,D#4,63,311.13,15,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_Ds4_15_forte_normal.mp3,database,brass,2.456,2.368,ok,loud,normal,False,mid
+trumpet,F4,65,349.23,15,fortissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_F4_15_fortissimo_normal.mp3,database,brass,2.612,2.159,ok,loud,normal,False,mid
+trumpet,A4,69,440.0,15,fortissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_A4_15_fortissimo_normal.mp3,database,brass,2.743,2.357,ok,loud,normal,False,mid
+trumpet,C5,72,523.25,15,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_C5_15_forte_normal.mp3,database,brass,2.717,2.287,ok,loud,normal,False,mid
+trumpet,C#5,73,554.37,15,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_Cs5_15_forte_normal.mp3,database,brass,2.534,2.171,ok,loud,normal,False,high
+trumpet,E5,76,659.26,1,fortissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_E5_1_fortissimo_normal.mp3,database,brass,2.638,2.183,ok,loud,normal,False,high
+trumpet,G#5,80,830.61,very-long,fortissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_Gs5_very-long_fortissimo_normal.mp3,database,brass,1.75,1.718,ok,loud,normal,False,high
+trumpet,B5,83,987.77,very-long,fortissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_B5_very-long_fortissimo_normal.mp3,database,brass,1.62,1.602,ok,loud,normal,False,high
+trumpet,E6,88,1318.51,15,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_E6_15_forte_normal.mp3,database,brass,2.142,1.73,ok,loud,normal,False,high
+trumpet,F2,41,87.31,very-long,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_F2_very-long_pianissimo_normal.mp3,database,brass,7.288,7.198,ok,soft,normal,False,low
+trumpet,A#2,46,116.54,long,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_As2_long_pianissimo_normal.mp3,database,brass,4.075,4.005,ok,soft,normal,False,low
+trumpet,E3,52,164.81,15,pianissimo,normal,D:\csdldpt\Brass\trumpet\trumpet_E3_15_pianissimo_normal.mp3,database,brass,2.508,2.45,ok,soft,normal,False,low
+trumpet,G3,55,196.0,15,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_G3_15_forte_normal.mp3,database,brass,2.456,2.345,ok,loud,normal,False,low
+trumpet,G#3,56,207.65,15,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_Gs3_15_forte_normal.mp3,database,brass,2.586,2.426,ok,loud,normal,False,low
+trumpet,A3,57,220.0,15,forte,normal,D:\csdldpt\Brass\trumpet\trumpet_A3_15_forte_normal.mp3,database,brass,2.299,2.043,ok,loud,normal,False,mid
+trombone,E2,40,82.41,very-long,piano,normal,D:\csdldpt\Brass\trombone\trombone_E2_very-long_piano_normal.mp3,database,brass,4.702,4.679,ok,soft,normal,False,low
+trombone,G2,43,98.0,very-long,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_G2_very-long_pianissimo_normal.mp3,database,brass,3.448,3.425,ok,soft,normal,False,low
+trombone,A#2,46,116.54,very-long,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_As2_very-long_pianissimo_normal.mp3,database,brass,5.538,5.503,ok,soft,normal,False,low
+trombone,C#3,49,138.59,15,piano,normal,D:\csdldpt\Brass\trombone\trombone_Cs3_15_piano_normal.mp3,database,brass,1.332,1.289,ok,soft,normal,False,low
+trombone,F3,53,174.61,15,piano,normal,D:\csdldpt\Brass\trombone\trombone_F3_15_piano_normal.mp3,database,brass,1.306,1.242,ok,soft,normal,False,low
+trombone,G#3,56,207.65,15,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_Gs3_15_pianissimo_normal.mp3,database,brass,1.254,1.242,ok,soft,normal,False,low
+trombone,A3,57,220.0,15,piano,normal,D:\csdldpt\Brass\trombone\trombone_A3_15_piano_normal.mp3,database,brass,1.358,1.324,ok,soft,normal,False,mid
+trombone,C4,60,261.63,15,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_C4_15_pianissimo_normal.mp3,database,brass,1.358,1.324,ok,soft,normal,False,mid
+trombone,D#4,63,311.13,15,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_Ds4_15_pianissimo_normal.mp3,database,brass,1.254,1.173,ok,soft,normal,False,mid
+trombone,F#4,66,369.99,15,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_Fs4_15_pianissimo_normal.mp3,database,brass,1.28,1.196,ok,soft,normal,False,mid
+trombone,A4,69,440.0,15,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_A4_15_pianissimo_normal.mp3,database,brass,1.202,0.906,ok,soft,normal,False,mid
+trombone,C5,72,523.25,15,piano,normal,D:\csdldpt\Brass\trombone\trombone_C5_15_piano_normal.mp3,database,brass,1.28,1.08,ok,soft,normal,False,mid
+trombone,C#5,73,554.37,15,piano,normal,D:\csdldpt\Brass\trombone\trombone_Cs5_15_piano_normal.mp3,database,brass,1.463,1.358,ok,soft,normal,False,high
+trombone,D5,74,587.33,15,piano,normal,D:\csdldpt\Brass\trombone\trombone_D5_15_piano_normal.mp3,database,brass,1.254,0.998,ok,soft,normal,False,high
+trombone,D#5,75,622.25,15,piano,normal,D:\csdldpt\Brass\trombone\trombone_Ds5_15_piano_normal.mp3,database,brass,1.384,1.219,ok,soft,normal,False,high
+trombone,D#5,75,622.25,15,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_Ds5_15_pianissimo_normal.mp3,database,brass,1.28,1.091,ok,soft,normal,False,high
+trombone,E5,76,659.26,15,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_E5_15_pianissimo_normal.mp3,database,brass,1.411,1.358,ok,soft,normal,False,high
+trombone,E2,40,82.41,very-long,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_E2_very-long_mezzo-forte_normal.mp3,database,brass,5.355,5.294,ok,medium,normal,False,low
+trombone,G2,43,98.0,very-long,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_G2_very-long_mezzo-forte_normal.mp3,database,brass,5.146,5.074,ok,medium,normal,False,low
+trombone,A#2,46,116.54,very-long,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_As2_very-long_mezzo-forte_normal.mp3,database,brass,6.322,6.281,ok,medium,normal,False,low
+trombone,D3,50,146.83,1,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_D3_1_mezzo-forte_normal.mp3,database,brass,0.94,0.906,ok,medium,normal,False,low
+trombone,F3,53,174.61,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_F3_15_mezzo-forte_normal.mp3,database,brass,1.332,1.184,ok,medium,normal,False,low
+trombone,G#3,56,207.65,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_Gs3_15_mezzo-forte_normal.mp3,database,brass,1.384,0.952,ok,medium,normal,False,low
+trombone,A3,57,220.0,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_A3_15_mezzo-forte_normal.mp3,database,brass,1.228,0.836,ok,medium,normal,False,mid
+trombone,C4,60,261.63,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_C4_15_mezzo-forte_normal.mp3,database,brass,1.228,1.196,ok,medium,normal,False,mid
+trombone,D4,62,293.66,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_D4_15_mezzo-forte_normal.mp3,database,brass,1.228,1.184,ok,medium,normal,False,mid
+trombone,F4,65,349.23,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_F4_15_mezzo-forte_normal.mp3,database,brass,1.28,0.929,ok,medium,normal,False,mid
+trombone,G4,67,392.0,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_G4_15_mezzo-forte_normal.mp3,database,brass,1.254,0.801,ok,medium,normal,False,mid
+trombone,C5,72,523.25,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_C5_15_mezzo-forte_normal.mp3,database,brass,1.202,0.94,ok,medium,normal,False,mid
+trombone,D#5,75,622.25,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_Ds5_15_mezzo-forte_normal.mp3,database,brass,1.228,1.149,ok,medium,normal,False,high
+trombone,E5,76,659.26,15,mezzo-forte,normal,D:\csdldpt\Brass\trombone\trombone_E5_15_mezzo-forte_normal.mp3,database,brass,1.28,1.115,ok,medium,normal,False,high
+trombone,E2,40,82.41,long,forte,normal,D:\csdldpt\Brass\trombone\trombone_E2_long_forte_normal.mp3,database,brass,3.056,2.833,ok,loud,normal,False,low
+trombone,G2,43,98.0,long,forte,normal,D:\csdldpt\Brass\trombone\trombone_G2_long_forte_normal.mp3,database,brass,6.008,5.805,ok,loud,normal,False,low
+trombone,A#2,46,116.54,very-long,fortissimo,normal,D:\csdldpt\Brass\trombone\trombone_As2_very-long_fortissimo_normal.mp3,database,brass,3.605,3.506,ok,loud,normal,False,low
+trombone,F3,53,174.61,15,fortissimo,normal,D:\csdldpt\Brass\trombone\trombone_F3_15_fortissimo_normal.mp3,database,brass,1.332,1.068,ok,loud,normal,False,low
+trombone,G#3,56,207.65,15,forte,normal,D:\csdldpt\Brass\trombone\trombone_Gs3_15_forte_normal.mp3,database,brass,1.254,1.045,ok,loud,normal,False,low
+trombone,A3,57,220.0,15,forte,normal,D:\csdldpt\Brass\trombone\trombone_A3_15_forte_normal.mp3,database,brass,1.254,1.219,ok,loud,normal,False,mid
+trombone,C4,60,261.63,15,forte,normal,D:\csdldpt\Brass\trombone\trombone_C4_15_forte_normal.mp3,database,brass,1.254,1.207,ok,loud,normal,False,mid
+trombone,D#4,63,311.13,15,fortissimo,normal,D:\csdldpt\Brass\trombone\trombone_Ds4_15_fortissimo_normal.mp3,database,brass,1.306,0.975,ok,loud,normal,False,mid
+trombone,F#4,66,369.99,15,fortissimo,normal,D:\csdldpt\Brass\trombone\trombone_Fs4_15_fortissimo_normal.mp3,database,brass,1.384,1.126,ok,loud,normal,False,mid
+trombone,A4,69,440.0,15,fortissimo,normal,D:\csdldpt\Brass\trombone\trombone_A4_15_fortissimo_normal.mp3,database,brass,1.306,0.859,ok,loud,normal,False,mid
+trombone,C5,72,523.25,15,forte,normal,D:\csdldpt\Brass\trombone\trombone_C5_15_forte_normal.mp3,database,brass,1.306,0.964,ok,loud,normal,False,mid
+trombone,C#5,73,554.37,15,fortissimo,normal,D:\csdldpt\Brass\trombone\trombone_Cs5_15_fortissimo_normal.mp3,database,brass,1.384,1.057,ok,loud,normal,False,high
+trombone,E5,76,659.26,15,forte,normal,D:\csdldpt\Brass\trombone\trombone_E5_15_forte_normal.mp3,database,brass,1.306,1.01,ok,loud,normal,False,high
+trombone,G5,79,783.99,15,fortissimo,normal,D:\csdldpt\Brass\trombone\trombone_G5_15_fortissimo_normal.mp3,database,brass,1.358,1.091,ok,loud,normal,False,high
+trombone,A#5,82,932.33,15,fortissimo,normal,D:\csdldpt\Brass\trombone\trombone_As5_15_fortissimo_normal.mp3,database,brass,1.698,0.975,ok,loud,normal,False,high
+trombone,E6,88,1318.51,15,forte,normal,D:\csdldpt\Brass\trombone\trombone_E6_15_forte_normal.mp3,database,brass,1.019,0.813,ok,loud,normal,False,high
+trombone,C#5,73,554.37,15,pianissimo,normal,D:\csdldpt\Brass\trombone\trombone_Cs5_15_pianissimo_normal.mp3,database,brass,1.228,1.045,ok,soft,normal,False,high
+trombone,F#5,78,739.99,15,fortissimo,normal,D:\csdldpt\Brass\trombone\trombone_Fs5_15_fortissimo_normal.mp3,database,brass,1.358,0.94,ok,loud,normal,False,high
+trombone,D#6,87,1244.51,15,forte,normal,D:\csdldpt\Brass\trombone\trombone_Ds6_15_forte_normal.mp3,database,brass,1.202,0.964,ok,loud,normal,False,high
+french-horn,A#1,34,58.27,15,piano,normal,D:\csdldpt\Brass\french horn\french-horn_As1_15_piano_normal.mp3,database,brass,2.142,2.13,ok,soft,normal,False,low
+french-horn,C#2,37,69.3,long,piano,normal,D:\csdldpt\Brass\french horn\french-horn_Cs2_long_piano_normal.mp3,database,brass,2.717,2.705,ok,soft,normal,False,low
+french-horn,E2,40,82.41,15,piano,normal,D:\csdldpt\Brass\french horn\french-horn_E2_15_piano_normal.mp3,database,brass,2.377,2.366,ok,soft,normal,False,low
+french-horn,F#2,42,92.5,15,piano,normal,D:\csdldpt\Brass\french horn\french-horn_Fs2_15_piano_normal.mp3,database,brass,2.377,2.366,ok,soft,normal,False,low
+french-horn,A2,45,110.0,15,piano,normal,D:\csdldpt\Brass\french horn\french-horn_A2_15_piano_normal.mp3,database,brass,2.142,2.13,ok,soft,normal,False,low
+french-horn,C3,48,130.81,15,piano,normal,D:\csdldpt\Brass\french horn\french-horn_C3_15_piano_normal.mp3,database,brass,2.194,2.183,ok,soft,normal,False,low
+french-horn,C#3,49,138.59,15,piano,normal,D:\csdldpt\Brass\french horn\french-horn_Cs3_15_piano_normal.mp3,database,brass,2.299,2.287,ok,soft,normal,False,mid
+french-horn,E3,52,164.81,long,piano,normal,D:\csdldpt\Brass\french horn\french-horn_E3_long_piano_normal.mp3,database,brass,2.247,2.235,ok,soft,normal,False,mid
+french-horn,F#3,54,185.0,15,piano,normal,D:\csdldpt\Brass\french horn\french-horn_Fs3_15_piano_normal.mp3,database,brass,2.142,2.125,ok,soft,normal,False,mid
+french-horn,A3,57,220.0,very-long,piano,normal,D:\csdldpt\Brass\french horn\french-horn_A3_very-long_piano_normal.mp3,database,brass,7.68,7.663,ok,soft,normal,False,mid
+french-horn,B3,59,246.94,15,piano,normal,D:\csdldpt\Brass\french horn\french-horn_B3_15_piano_normal.mp3,database,brass,1.75,1.739,ok,soft,normal,False,mid
+french-horn,D4,62,293.66,long,piano,normal,D:\csdldpt\Brass\french horn\french-horn_D4_long_piano_normal.mp3,database,brass,2.299,2.287,ok,soft,normal,False,mid
+french-horn,D#4,63,311.13,15,piano,normal,D:\csdldpt\Brass\french horn\french-horn_Ds4_15_piano_normal.mp3,database,brass,1.776,1.753,ok,soft,normal,False,high
+french-horn,F#4,66,369.99,1,piano,normal,D:\csdldpt\Brass\french horn\french-horn_Fs4_1_piano_normal.mp3,database,brass,1.593,1.567,ok,soft,normal,False,high
+french-horn,G#4,68,415.3,long,piano,normal,D:\csdldpt\Brass\french horn\french-horn_Gs4_long_piano_normal.mp3,database,brass,2.011,1.985,ok,soft,normal,False,high
+french-horn,B4,71,493.88,long,piano,normal,D:\csdldpt\Brass\french horn\french-horn_B4_long_piano_normal.mp3,database,brass,2.142,2.101,ok,soft,normal,False,high
+french-horn,D5,74,587.33,long,piano,normal,D:\csdldpt\Brass\french horn\french-horn_D5_long_piano_normal.mp3,database,brass,1.802,1.791,ok,soft,normal,False,high
+french-horn,A#1,34,58.27,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_As1_15_mezzo-forte_normal.mp3,database,brass,1.855,1.823,ok,medium,normal,False,low
+french-horn,C#2,37,69.3,1,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_Cs2_1_mezzo-forte_normal.mp3,database,brass,1.672,1.66,ok,medium,normal,False,low
+french-horn,E2,40,82.41,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_E2_15_mezzo-forte_normal.mp3,database,brass,1.541,1.509,ok,medium,normal,False,low
+french-horn,F#2,42,92.5,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_Fs2_15_mezzo-forte_normal.mp3,database,brass,1.593,1.582,ok,medium,normal,False,low
+french-horn,A2,45,110.0,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_A2_15_mezzo-forte_normal.mp3,database,brass,1.646,1.579,ok,medium,normal,False,low
+french-horn,C3,48,130.81,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_C3_15_mezzo-forte_normal.mp3,database,brass,1.802,1.765,ok,medium,normal,False,low
+french-horn,C#3,49,138.59,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_Cs3_15_mezzo-forte_normal.mp3,database,brass,1.567,1.544,ok,medium,normal,False,mid
+french-horn,E3,52,164.81,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_E3_15_mezzo-forte_normal.mp3,database,brass,1.672,1.649,ok,medium,normal,False,mid
+french-horn,F#3,54,185.0,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_Fs3_15_mezzo-forte_normal.mp3,database,brass,1.75,1.707,ok,medium,normal,False,mid
+french-horn,A3,57,220.0,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_A3_15_mezzo-forte_normal.mp3,database,brass,1.724,1.712,ok,medium,normal,False,mid
+french-horn,B3,59,246.94,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_B3_15_mezzo-forte_normal.mp3,database,brass,1.776,1.73,ok,medium,normal,False,mid
+french-horn,D4,62,293.66,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_D4_15_mezzo-forte_normal.mp3,database,brass,1.672,1.66,ok,medium,normal,False,mid
+french-horn,D#4,63,311.13,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_Ds4_15_mezzo-forte_normal.mp3,database,brass,1.672,1.66,ok,medium,normal,False,high
+french-horn,F4,65,349.23,1,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_F4_1_mezzo-forte_normal.mp3,database,brass,1.567,1.544,ok,medium,normal,False,high
+french-horn,G#4,68,415.3,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_Gs4_15_mezzo-forte_normal.mp3,database,brass,1.776,1.741,ok,medium,normal,False,high
+french-horn,A#4,70,466.16,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_As4_15_mezzo-forte_normal.mp3,database,brass,1.672,1.544,ok,medium,normal,False,high
+french-horn,C5,72,523.25,15,mezzo-forte,normal,D:\csdldpt\Brass\french horn\french-horn_C5_15_mezzo-forte_normal.mp3,database,brass,1.855,1.788,ok,medium,normal,False,high
+french-horn,A#1,34,58.27,long,forte,normal,D:\csdldpt\Brass\french horn\french-horn_As1_long_forte_normal.mp3,database,brass,2.56,2.543,ok,loud,normal,False,low
+french-horn,C#2,37,69.3,long,forte,normal,D:\csdldpt\Brass\french horn\french-horn_Cs2_long_forte_normal.mp3,database,brass,2.56,2.531,ok,loud,normal,False,low
+french-horn,F2,41,87.31,1,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_F2_1_fortissimo_normal.mp3,database,brass,1.62,1.579,ok,loud,normal,False,low
+french-horn,A2,45,110.0,15,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_A2_15_fortissimo_normal.mp3,database,brass,1.907,1.892,ok,loud,normal,False,low
+french-horn,C3,48,130.81,15,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_C3_15_fortissimo_normal.mp3,database,brass,2.011,1.962,ok,loud,normal,False,low
+french-horn,C#3,49,138.59,very-long,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_Cs3_very-long_fortissimo_normal.mp3,database,brass,4.049,4.029,ok,loud,normal,False,mid
+french-horn,E3,52,164.81,long,forte,normal,D:\csdldpt\Brass\french horn\french-horn_E3_long_forte_normal.mp3,database,brass,2.586,2.566,ok,loud,normal,False,mid
+french-horn,G3,55,196.0,long,forte,normal,D:\csdldpt\Brass\french horn\french-horn_G3_long_forte_normal.mp3,database,brass,2.429,2.392,ok,loud,normal,False,mid
+french-horn,A3,57,220.0,15,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_A3_15_fortissimo_normal.mp3,database,brass,2.22,2.171,ok,loud,normal,False,mid
+french-horn,C4,60,261.63,very-long,forte,normal,D:\csdldpt\Brass\french horn\french-horn_C4_very-long_forte_normal.mp3,database,brass,8.725,8.661,ok,loud,normal,False,mid
+french-horn,D4,62,293.66,15,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_D4_15_fortissimo_normal.mp3,database,brass,1.959,1.881,ok,loud,normal,False,mid
+french-horn,D#4,63,311.13,very-long,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_Ds4_very-long_fortissimo_normal.mp3,database,brass,3.474,3.425,ok,loud,normal,False,high
+french-horn,F#4,66,369.99,15,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_Fs4_15_fortissimo_normal.mp3,database,brass,1.855,1.73,ok,loud,normal,False,high
+french-horn,B4,71,493.88,long,forte,normal,D:\csdldpt\Brass\french horn\french-horn_B4_long_forte_normal.mp3,database,brass,2.116,1.974,ok,loud,normal,False,high
+french-horn,C#5,73,554.37,very-long,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_Cs5_very-long_fortissimo_normal.mp3,database,brass,2.821,2.647,ok,loud,normal,False,high
+french-horn,E5,76,659.26,long,fortissimo,normal,D:\csdldpt\Brass\french horn\french-horn_E5_long_fortissimo_normal.mp3,database,brass,2.09,1.95,ok,loud,normal,False,high
+tuba,A#0,22,29.14,long,pianissimo,normal,D:\csdldpt\Brass\tuba\tuba_As0_long_pianissimo_normal.mp3,database,brass,2.011,1.985,ok,soft,normal,False,low
+tuba,C#1,25,34.65,long,piano,normal,D:\csdldpt\Brass\tuba\tuba_Cs1_long_piano_normal.mp3,database,brass,2.22,2.206,ok,soft,normal,False,low
+tuba,F1,29,43.65,15,piano,normal,D:\csdldpt\Brass\tuba\tuba_F1_15_piano_normal.mp3,database,brass,1.097,1.068,ok,soft,normal,False,low
+tuba,G#1,32,51.91,025,piano,normal,D:\csdldpt\Brass\tuba\tuba_Gs1_025_piano_normal.mp3,database,brass,1.045,1.01,ok,soft,normal,False,low
+tuba,A#1,34,58.27,15,pianissimo,normal,D:\csdldpt\Brass\tuba\tuba_As1_15_pianissimo_normal.mp3,database,brass,1.019,0.998,ok,soft,normal,False,low
+tuba,C2,36,65.41,15,pianissimo,normal,D:\csdldpt\Brass\tuba\tuba_C2_15_pianissimo_normal.mp3,database,brass,1.071,1.033,ok,soft,normal,False,low
+tuba,C#2,37,69.3,15,piano,normal,D:\csdldpt\Brass\tuba\tuba_Cs2_15_piano_normal.mp3,database,brass,1.045,1.01,ok,soft,normal,False,mid
+tuba,D#2,39,77.78,15,piano,normal,D:\csdldpt\Brass\tuba\tuba_Ds2_15_piano_normal.mp3,database,brass,1.019,0.998,ok,soft,normal,False,mid
+tuba,F#2,42,92.5,15,pianissimo,normal,D:\csdldpt\Brass\tuba\tuba_Fs2_15_pianissimo_normal.mp3,database,brass,1.123,1.103,ok,soft,normal,False,mid
+tuba,A2,45,110.0,15,pianissimo,normal,D:\csdldpt\Brass\tuba\tuba_A2_15_pianissimo_normal.mp3,database,brass,1.097,1.068,ok,soft,normal,False,mid
+tuba,B2,47,123.47,15,pianissimo,normal,D:\csdldpt\Brass\tuba\tuba_B2_15_pianissimo_normal.mp3,database,brass,0.967,0.929,ok,soft,normal,False,mid
+tuba,D3,50,146.83,15,piano,normal,D:\csdldpt\Brass\tuba\tuba_D3_15_piano_normal.mp3,database,brass,0.836,0.801,ok,soft,normal,False,mid
+tuba,D#3,51,155.56,15,pianissimo,normal,D:\csdldpt\Brass\tuba\tuba_Ds3_15_pianissimo_normal.mp3,database,brass,0.993,0.952,ok,soft,normal,False,high
+tuba,F3,53,174.61,15,piano,normal,D:\csdldpt\Brass\tuba\tuba_F3_15_piano_normal.mp3,database,brass,0.967,0.917,ok,soft,normal,False,high
+tuba,G#3,56,207.65,15,pianissimo,normal,D:\csdldpt\Brass\tuba\tuba_Gs3_15_pianissimo_normal.mp3,database,brass,0.914,0.894,ok,soft,normal,False,high
+tuba,B3,59,246.94,15,piano,normal,D:\csdldpt\Brass\tuba\tuba_B3_15_piano_normal.mp3,database,brass,0.914,0.882,ok,soft,normal,False,high
+tuba,F4,65,349.23,15,pianissimo,normal,D:\csdldpt\Brass\tuba\tuba_F4_15_pianissimo_normal.mp3,database,brass,0.888,0.836,ok,soft,normal,False,high
+tuba,A#0,22,29.14,long,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_As0_long_mezzo-piano_normal.mp3,database,brass,2.508,2.496,ok,medium,normal,False,low
+tuba,C1,24,32.7,long,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_C1_long_mezzo-piano_normal.mp3,database,brass,2.952,2.914,ok,medium,normal,False,low
+tuba,F1,29,43.65,15,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_F1_15_mezzo-piano_normal.mp3,database,brass,1.176,1.161,ok,medium,normal,False,low
+tuba,G1,31,49.0,15,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_G1_15_mezzo-piano_normal.mp3,database,brass,0.967,0.955,ok,medium,normal,False,low
+tuba,A#1,34,58.27,1,mezzo-forte,normal,D:\csdldpt\Brass\tuba\tuba_As1_1_mezzo-forte_normal.mp3,database,brass,0.967,0.94,ok,medium,normal,False,low
+tuba,C2,36,65.41,1,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_C2_1_mezzo-piano_normal.mp3,database,brass,0.94,0.929,ok,medium,normal,False,low
+tuba,C#2,37,69.3,15,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_Cs2_15_mezzo-piano_normal.mp3,database,brass,0.862,0.848,ok,medium,normal,False,mid
+tuba,E2,40,82.41,15,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_E2_15_mezzo-piano_normal.mp3,database,brass,0.836,0.824,ok,medium,normal,False,mid
+tuba,G2,43,98.0,15,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_G2_15_mezzo-piano_normal.mp3,database,brass,0.836,0.801,ok,medium,normal,False,mid
+tuba,A2,45,110.0,15,mezzo-forte,normal,D:\csdldpt\Brass\tuba\tuba_A2_15_mezzo-forte_normal.mp3,database,brass,0.94,0.917,ok,medium,normal,False,mid
+tuba,C3,48,130.81,1,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_C3_1_mezzo-piano_normal.mp3,database,brass,1.202,1.184,ok,medium,normal,False,mid
+tuba,D3,50,146.83,025,mezzo-forte,normal,D:\csdldpt\Brass\tuba\tuba_D3_025_mezzo-forte_normal.mp3,database,brass,0.862,0.836,ok,medium,normal,False,mid
+tuba,D#3,51,155.56,15,mezzo-forte,normal,D:\csdldpt\Brass\tuba\tuba_Ds3_15_mezzo-forte_normal.mp3,database,brass,1.176,1.138,ok,medium,normal,False,high
+tuba,F3,53,174.61,15,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_F3_15_mezzo-piano_normal.mp3,database,brass,0.967,0.929,ok,medium,normal,False,high
+tuba,G#3,56,207.65,1,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_Gs3_1_mezzo-piano_normal.mp3,database,brass,0.888,0.859,ok,medium,normal,False,high
+tuba,C#4,61,277.18,15,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_Cs4_15_mezzo-piano_normal.mp3,database,brass,0.862,0.824,ok,medium,normal,False,high
+tuba,F4,65,349.23,15,mezzo-piano,normal,D:\csdldpt\Brass\tuba\tuba_F4_15_mezzo-piano_normal.mp3,database,brass,1.071,1.022,ok,medium,normal,False,high
+tuba,A#0,22,29.14,long,forte,normal,D:\csdldpt\Brass\tuba\tuba_As0_long_forte_normal.mp3,database,brass,1.933,1.904,ok,loud,normal,False,low
+tuba,C#1,25,34.65,long,fortissimo,normal,D:\csdldpt\Brass\tuba\tuba_Cs1_long_fortissimo_normal.mp3,database,brass,1.411,1.382,ok,loud,normal,False,low
+tuba,F#1,30,46.25,05,fortissimo,normal,D:\csdldpt\Brass\tuba\tuba_Fs1_05_fortissimo_normal.mp3,database,brass,0.836,0.801,ok,loud,normal,False,low
+tuba,A#1,34,58.27,1,forte,normal,D:\csdldpt\Brass\tuba\tuba_As1_1_forte_normal.mp3,database,brass,1.202,1.173,ok,loud,normal,False,low
+tuba,C2,36,65.41,1,forte,normal,D:\csdldpt\Brass\tuba\tuba_C2_1_forte_normal.mp3,database,brass,1.019,0.987,ok,loud,normal,False,low
+tuba,C#2,37,69.3,15,fortissimo,normal,D:\csdldpt\Brass\tuba\tuba_Cs2_15_fortissimo_normal.mp3,database,brass,1.176,1.149,ok,loud,normal,False,mid
+tuba,E2,40,82.41,15,fortissimo,normal,D:\csdldpt\Brass\tuba\tuba_E2_15_fortissimo_normal.mp3,database,brass,1.045,1.022,ok,loud,normal,False,mid
+tuba,F#2,42,92.5,15,forte,normal,D:\csdldpt\Brass\tuba\tuba_Fs2_15_forte_normal.mp3,database,brass,0.888,0.848,ok,loud,normal,False,mid
+tuba,A2,45,110.0,15,fortissimo,normal,D:\csdldpt\Brass\tuba\tuba_A2_15_fortissimo_normal.mp3,database,brass,1.071,1.033,ok,loud,normal,False,mid
+tuba,C3,48,130.81,05,forte,normal,D:\csdldpt\Brass\tuba\tuba_C3_05_forte_normal.mp3,database,brass,0.862,0.824,ok,loud,normal,False,mid
+tuba,D3,50,146.83,1,fortissimo,normal,D:\csdldpt\Brass\tuba\tuba_D3_1_fortissimo_normal.mp3,database,brass,1.019,0.987,ok,loud,normal,False,mid
+tuba,D#3,51,155.56,1,fortissimo,normal,D:\csdldpt\Brass\tuba\tuba_Ds3_1_fortissimo_normal.mp3,database,brass,0.993,0.952,ok,loud,normal,False,high
+tuba,G3,55,196.0,1,forte,normal,D:\csdldpt\Brass\tuba\tuba_G3_1_forte_normal.mp3,database,brass,0.967,0.94,ok,loud,normal,False,high
+tuba,B3,59,246.94,1,fortissimo,normal,D:\csdldpt\Brass\tuba\tuba_B3_1_fortissimo_normal.mp3,database,brass,0.94,0.906,ok,loud,normal,False,high
+tuba,D#4,63,311.13,15,fortissimo,normal,D:\csdldpt\Brass\tuba\tuba_Ds4_15_fortissimo_normal.mp3,database,brass,0.967,0.929,ok,loud,normal,False,high
+tuba,F4,65,349.23,15,forte,normal,D:\csdldpt\Brass\tuba\tuba_F4_15_forte_normal.mp3,database,brass,0.914,0.859,ok,loud,normal,False,high

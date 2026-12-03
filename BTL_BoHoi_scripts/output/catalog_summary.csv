@@ -1,0 +1,13 @@
+﻿role,instrument,tong_file,phrase,nhieu_cao_do,cuong_do_thay_doi,not_don_binh_thuong,bt_tu_0_5s,bt_tu_0_8s,bt_tu_1_0s,dac_biet_tu_0_8s,not_thap,not_cao
+database,bassoon,720,55,27,12,633,346,312,308,0,A#1,G5
+database,clarinet,846,53,36,14,752,587,566,464,0,D3,C7
+database,cor-anglais,691,49,6,11,642,632,445,306,0,E3,B5
+database,flute,878,70,39,14,764,576,434,347,0,C4,F7
+database,french-horn,652,65,33,15,528,417,375,286,23,A#1,F5
+database,oboe,596,39,33,0,530,417,386,275,0,A#3,A#6
+database,saxophone,732,56,47,13,608,416,215,156,1,D3,G6
+database,trombone,831,47,40,10,747,565,309,170,10,E2,F6
+database,trumpet,485,69,26,15,416,364,265,228,0,E2,E6
+database,tuba,972,19,47,10,815,509,224,74,25,A#0,F4
+unseen_query,bass-clarinet,944,73,30,6,847,612,296,249,10,C2,C6
+unseen_query,contrabassoon,710,48,32,10,613,581,352,334,15,A#0,D4

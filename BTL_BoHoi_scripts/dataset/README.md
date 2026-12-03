@@ -1,0 +1,11 @@
+# Bộ dữ liệu tiếng nhạc cụ bộ hơi
+- Số file: 500 — 10 nhạc cụ (flute, oboe, clarinet, bassoon, saxophone, cor-anglais, trumpet, trombone, french-horn, tuba)
+- Nguồn: Philharmonia Orchestra Sound Samples. Giấy phép: Theo dieu khoan su dung tren philharmonia.co.uk (ghi nguon)
+- Định dạng: WAV PCM 16-bit, 44100 Hz, mono
+- Tiền xử lý: cắt khoảng lặng (ngưỡng 40 dB dưới đỉnh), chuẩn hoá đỉnh -1.0 dBFS
+- Mỗi file chứa đúng 1 nhạc cụ, 1 nốt (đã loại câu nhạc, trill, tremolo, glissando, slur, cường độ thay đổi)
+- Chọn theo ma trận cường độ (nhỏ/vừa/to) × quãng (thấp/trung/cao) của từng nhạc cụ
+- Cột special_technique = True: file kỹ thuật đặc biệt (vibrato, mute…), chỉ có khi bật tuỳ chọn
+- Không dùng file english-horn_* vì trùng từng byte với cor-anglais_*
+- Cấu trúc: <family>/<instrument>/<tên gốc>.wav ; thông tin chi tiết trong metadata.csv
+- Tên file gốc: <nhạc cụ>_<nốt>_<mã độ dài>_<cường độ>_<kỹ thuật>

@@ -1,0 +1,11 @@
+﻿family,instrument,so_file,so_not,not_thap,not_cao,do_dai_tb,do_dai_min,do_dai_max
+brass,french-horn,50,25,A#1,E5,2.27,1.51,8.66
+brass,trombone,50,25,E2,E6,1.74,0.8,6.28
+brass,trumpet,50,30,E2,E6,2.12,1.02,7.2
+brass,tuba,50,26,A#0,F4,1.1,0.8,2.91
+woodwind,bassoon,50,30,A#1,G5,1.34,1.15,1.64
+woodwind,clarinet,50,27,D3,C7,2.12,1.68,2.47
+woodwind,cor-anglais,50,22,E3,B5,1.78,0.92,2.43
+woodwind,flute,50,27,C4,E7,1.69,0.96,4.87
+woodwind,oboe,50,28,A#3,A#6,1.56,0.99,1.9
+woodwind,saxophone,50,28,D3,F6,1.2,0.82,4.16
