@@ -28,11 +28,9 @@ eng = get_engine()
 meta = eng.meta
 
 st.title("🎺 Tìm kiếm tiếng nhạc cụ bộ hơi tương đồng")
-tab_search, tab_flow, tab_eval, tab_db = st.tabs(
-    ["🔎 Tìm kiếm", "🧩 Sơ đồ khối & quy trình", "📊 Đánh giá", "🗄️ CSDL"])
 
 # =====================================================================  TÌM KIẾM
-with tab_search:
+if True:
     src = st.radio("Nguồn file truy vấn",
                    ["Tải file lên", "Nhạc cụ CHƯA có trong CSDL", "Một file trong CSDL (bỏ chính nó)"],
                    horizontal=True)
@@ -142,77 +140,3 @@ with tab_search:
         ax.set_xticks(xs); ax.set_xticklabels(np.array(eng.cols)[eng.timbre], rotation=90, fontsize=6)
         ax.legend(); fig.tight_layout(); st.pyplot(fig); plt.close(fig)
 
-# =====================================================================  SƠ ĐỒ KHỐI
-with tab_flow:
-    st.subheader("Sơ đồ khối hệ thống")
-    st.graphviz_chart("""
-    digraph G { rankdir=LR; node [shape=box, style="rounded,filled", fillcolor="#EAF1FB", fontname="Arial"];
-      subgraph cluster_off { label="Giai đoạn xây dựng CSDL (chạy một lần)"; style=dashed;
-        A [label="① Thu thập & chọn file\\n(01_catalog, 02_select)"];
-        B [label="② Tiền xử lý\\n(03_preprocess)\\nWAV 44,1 kHz mono"];
-        C [label="③ Trích 75 đặc trưng\\n(06_features)"];
-        D [label="④ CSDL SQLite\\n(08_build_db)\\naudio_files · features · scaler_params", fillcolor="#FFF2CC"];
-        A -> B -> C -> D; }
-      subgraph cluster_on { label="Giai đoạn truy vấn (mỗi lần tìm)"; style=dashed;
-        Q [label="⑤ File âm thanh mới\\n(tải lên)", fillcolor="#E2F0D9"];
-        P [label="⑥ Tiền xử lý\\ncắt lặng, chuẩn hoá đỉnh"];
-        E [label="⑦ Trích 75 đặc trưng\\n(cùng hàm extract)"];
-        N [label="⑧ Chuẩn hoá z-score\\n+ trọng số nhóm"];
-        S [label="⑨ Cosine với 500 vector\\nchọn bộ âm sắc 62 chiều"];
-        R [label="⑩ Top-5 giảm dần\\n+ kết quả trung gian", fillcolor="#E2F0D9"];
-        Q -> P -> E -> N -> S -> R; }
-      D -> N [label="mean, std,\\ntrọng số", style=dashed];
-      D -> S [label="500 vector", style=dashed]; }
-    """)
-    st.markdown("""
-| Khối | Chức năng | Vào | Ra |
-|---|---|---|---|
-| ① Thu thập & chọn | Quét 9.749 file Philharmonia, lọc nốt đơn chơi bình thường, chọn 50 file/nhạc cụ theo ma trận cường độ × quãng | file MP3 gốc | `selected.csv` (500 file) |
-| ② Tiền xử lý | MP3 → WAV mono 44,1 kHz, cắt lặng (−40 dB), chuẩn hoá đỉnh −1 dBFS | 500 MP3 | 500 WAV + `metadata.csv` |
-| ③ Trích đặc trưng | 5 nhóm: thời gian (5), phổ (15), hoạ âm (3), MFCC (40), chroma (12) | WAV | vector 75 chiều/file |
-| ④ CSDL SQLite | Lưu metadata, đặc trưng, tham số chuẩn hoá | CSV | `instruments.db` |
-| ⑥ Tiền xử lý truy vấn | Giống ② để đặc trưng so sánh được | file bất kỳ | tín hiệu chuẩn |
-| ⑦ Trích đặc trưng | Dùng đúng hàm của ③, không dùng nhãn | tín hiệu | vector 75 chiều |
-| ⑧ Chuẩn hoá | Điền giá trị thiếu, z-score theo mean/std trong CSDL, nhân trọng số 1/√(số chiều nhóm) | vector thô | vector chuẩn hoá |
-| ⑨ Tương đồng | Cosine trên bộ âm sắc (T + S + M + độ sáng + tỉ lệ hoạ âm lẻ/chẵn); bỏ cao độ vì không phân biệt nhạc cụ | vector truy vấn + 500 vector | 500 điểm cosine |
-| ⑩ Xếp hạng | Sắp giảm dần, lấy 5 file đầu | điểm cosine | top-5 + bảng trung gian |
-""")
-    st.markdown("""**Quy trình:** (1) người dùng chọn/tải file → (2) tiền xử lý → (3) trích 75 đặc trưng → (4) chuẩn hoá bằng tham số
-của CSDL → (5) tính cosine với từng file trong CSDL trên bộ đặc trưng âm sắc → (6) trả 5 file có cosine lớn nhất,
-kèm các giá trị trung gian để kiểm tra.""")
-
-# =====================================================================  ĐÁNH GIÁ
-with tab_eval:
-    st.subheader("Đánh giá: Precision@5 (leave-one-out)")
-    st.write("Lần lượt dùng từng file trong CSDL làm truy vấn (bỏ chính nó), lấy 5 file giống nhất. "
-             "**P@5 nhạc cụ** = tỉ lệ trong 5 file có cùng nhạc cụ; **P@5 hơi gỗ/đồng** = cùng nhóm.")
-    loo = eng.leave_one_out_p5()
-    c1, c2 = st.columns(2)
-    c1.metric("P@5 theo nhạc cụ (trung bình)", f"{loo.P5_nhac_cu.mean():.3f}")
-    c2.metric("P@5 theo nhóm hơi gỗ/đồng", f"{loo.P5_go_dong.mean():.3f}")
-    per = loo.groupby(["family", "instrument"])[["P5_nhac_cu", "P5_go_dong"]].mean().reset_index()
-    fig, ax = plt.subplots(figsize=(9, 3.2))
-    x = np.arange(len(per))
-    ax.bar(x - .2, per.P5_nhac_cu, .4, label="cùng nhạc cụ"); ax.bar(x + .2, per.P5_go_dong, .4, label="cùng nhóm")
-    ax.set_xticks(x); ax.set_xticklabels(per.instrument, rotation=30); ax.set_ylim(0, 1.05); ax.legend()
-    fig.tight_layout(); st.pyplot(fig); plt.close(fig)
-    st.dataframe(per.round(3), hide_index=True)
-    st.caption("Lưu ý: CSDL có nhiều file cùng nhạc cụ + cùng nốt, nên điểm có thể cao hơn thực tế khi gặp nốt lạ. "
-               "Xem thêm output/precision_at_5.csv (có bản loại các file cùng nhạc cụ + cùng nốt).")
-
-# =====================================================================  CSDL
-with tab_db:
-    st.subheader("Cơ sở dữ liệu SQLite: output/instruments.db")
-    st.markdown("Bảng `audio_files` (metadata) · `features` (75 đặc trưng/file) · `scaler_params` (mean, std, trọng số) · view `v_feature_summary`.")
-    import sqlite3
-    con = sqlite3.connect(OUT_DIR / "instruments.db")
-    sql = st.text_area("Truy vấn SQL (chỉ đọc)", "SELECT * FROM v_feature_summary", height=100)
-    if st.button("Chạy"):
-        if sql.strip().lower().startswith("select"):
-            try:
-                st.dataframe(pd.read_sql(sql, con), use_container_width=True)
-            except Exception as e:
-                st.error(str(e))
-        else:
-            st.warning("Chỉ cho phép câu lệnh SELECT.")
-    con.close()
